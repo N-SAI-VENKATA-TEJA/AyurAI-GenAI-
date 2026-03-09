@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1",
+    "problem": "Cough",
+    "remedy": "Tulsi Ginger Tea",
+    "ingredients": ["Tulsi (Holy Basil) leaves", "Ginger", "Honey"],
+    "preparation": "Boil 8-10 tulsi leaves and 1 inch of crushed ginger in a cup of water for five minutes. Strain the mixture, add a teaspoon of honey when warm, and drink 2-3 times a day.",
+    "benefits": "Soothes the throat, reduces inflammation, and acts as an expectorant to clear mucus.",
+    "precautions": "Avoid adding honey to boiling hot water. Consult a doctor if the cough persists for more than three days or is accompanied by high fever."
+  },
+  {
+    "id": "2",
+    "problem": "Sore Throat",
+    "remedy": "Turmeric Salt Water Gargle",
+    "ingredients": ["Turmeric powder", "Salt", "Warm water"],
+    "preparation": "Mix half a teaspoon of turmeric powder and half a teaspoon of salt in a glass of warm water. Gargle with this solution 3-4 times a day.",
+    "benefits": "Turmeric has antimicrobial and anti-inflammatory properties, while salt helps draw out fluids from swollen tissues.",
+    "precautions": "Do not swallow the mixture. If the sore throat is severe or lasts over a week, consult a healthcare provider."
+  },
+  {
+    "id": "3",
+    "problem": "Cold",
+    "remedy": "Steam Inhalation with Ajwain",
+    "ingredients": ["Ajwain (Carom seeds)", "Hot water"],
+    "preparation": "Boil water in a wide pan. Add 1 tablespoon of crushed ajwain seeds. Cover your head with a towel and inhale the steam for 5-10 minutes.",
+    "benefits": "Helps relieve nasal congestion, opens up the respiratory tract, and provides quick relief from a blocked nose.",
+    "precautions": "Keep a safe distance from the hot water to avoid burns. Stop if you feel dizzy."
+  },
+  {
+    "id": "4",
+    "problem": "Indigestion",
+    "remedy": "Cumin (Jeera) Water",
+    "ingredients": ["Cumin seeds (Jeera)", "Water"],
+    "preparation": "Boil 1 teaspoon of cumin seeds in a glass of water for 5 minutes. Let it cool down, strain, and drink after meals.",
+    "benefits": "Stimulates the secretion of digestive enzymes, relieves bloating, and improves overall digestion.",
+    "precautions": "Considered very safe, but if severe stomach pain occurs, seek medical attention."
+  },
+  {
+    "id": "5",
+    "problem": "Acidity",
+    "remedy": "Fennel (Saunf) Drink",
+    "ingredients": ["Fennel seeds (Saunf)", "Warm water"],
+    "preparation": "Steep 1 teaspoon of crushed fennel seeds in a cup of hot water for 10 minutes. Strain and drink. You can also chew on fennel seeds directly after meals.",
+    "benefits": "Cools the stomach lining, reduces acid reflux, and prevents gas formation.",
+    "precautions": "Safe for regular use. Persisting severe acidity could indicate GERD; consult a physician."
+  },
+  {
+    "id": "6",
+    "problem": "Headache",
+    "remedy": "Ginger Paste Application",
+    "ingredients": ["Dry ginger powder (Saunth)", "Water"],
+    "preparation": "Mix dry ginger powder with a little water to form a thick paste. Apply it to the forehead and let it sit for 15-20 minutes.",
+    "benefits": "Ginger helps reduce blood vessel inflammation in the head, providing relief from tension headaches.",
+    "precautions": "May cause a mild burning sensation on the skin. Wash off immediately if it irritates the skin excessively."
+  },
+  {
+    "id": "7",
+    "problem": "Fever",
+    "remedy": "Coriander (Dhania) Tea",
+    "ingredients": ["Coriander seeds", "Water"],
+    "preparation": "Boil 1 tablespoon of coriander seeds in half a liter of water until it reduces to half. Cool, strain, and drink in small quantities throughout the day.",
+    "benefits": "Coriander is naturally cooling and helps reduce body temperature and excessive thirst during fever.",
+    "precautions": "This helps with mild fevers. If the temperature exceeds 102°F (38.9°C) or lasts over 2 days, see a doctor."
+  },
+  {
+    "id": "8",
+    "problem": "Fatigue",
+    "remedy": "Warm Milk with Ashwagandha",
+    "ingredients": ["Ashwagandha powder", "Warm milk"],
+    "preparation": "Mix half to one teaspoon of Ashwagandha powder in a glass of warm milk. Drink this before bedtime.",
+    "benefits": "Acts as an adaptogen, reducing stress, calming the nervous system, and restoring energy levels.",
+    "precautions": "Avoid during pregnancy or if you have autoimmune conditions without doctor supervision."
+  },
+  {
+    "id": "9",
+    "problem": "Minor Wounds",
+    "remedy": "Turmeric Paste",
+    "ingredients": ["Turmeric powder", "Water or coconut oil"],
+    "preparation": "Clean the wound with water. Mix turmeric powder with a few drops of water or coconut oil to make a paste. Apply it directly over the minor cut or wound.",
+    "benefits": "Turmeric acts as a natural antiseptic and antibacterial agent, promoting faster healing and preventing infection.",
+    "precautions": "For deep cuts, puncture wounds, or if the bleeding doesn't stop, seek immediate medical attention."
+  },
+  {
+    "id": "10",
+    "problem": "Skin Irritation",
+    "remedy": "Neem Wash",
+    "ingredients": ["Neem leaves", "Water"],
+    "preparation": "Boil a handful of fresh neem leaves in water until the water color changes. Let it cool completely. Use this water to wash the irritated skin area.",
+    "benefits": "Neem is highly antibacterial, antifungal, and anti-inflammatory, soothing rashes, itching, and mild infections.",
+    "precautions": "Perform a patch test. Do not use on severe burns or open oozing wounds."
+  },
+  {
+    "id": "11",
+    "problem": "Immunity Boost",
+    "remedy": "Amla (Indian Gooseberry) Juice",
+    "ingredients": ["Fresh Amla", "Water", "Honey (optional)"],
+    "preparation": "Blend 1-2 fresh de-seeded amlas with half a cup of water. Strain the juice, add a teaspoon of honey, and drink it every morning on an empty stomach.",
+    "benefits": "Exceptionally rich in vitamin C and antioxidants, significantly strengthening the immune system against common infections.",
+    "precautions": "May cause minor throat irritation in some if consumed too cold. Avoid if you have high stomach acidity."
+  },
+  {
+    "id": "12",
+    "problem": "Constipation",
+    "remedy": "Warm Water with Ghee",
+    "ingredients": ["Cow's Ghee (Clarified butter)", "Warm water"],
+    "preparation": "Mix 1 teaspoon of pure cow ghee in a glass of hot/warm water. Drink it right before going to bed.",
+    "benefits": "Ghee acts as an excellent natural lubricant for the intestines, helping to soften stools and promote smooth bowel movements in the morning.",
+    "precautions": "If constipation is chronic and accompanied by severe pain or bleeding, see a doctor."
+  },
+  {
+    "id": "13",
+    "problem": "Toothache",
+    "remedy": "Clove Oil",
+    "ingredients": ["Clove oil", "Cotton swab"],
+    "preparation": "Dip a small cotton swab in clove oil. Gently apply the swab directly to the painful tooth or cavity and hold it there.",
+    "benefits": "Clove contains eugenol, which acts as a natural anesthetic and antibacterial agent, numbing the pain effectively.",
+    "precautions": "Avoid getting the oil on your tongue or sensitive gums. Do not swallow. Visit a dentist for an underlying cure."
+  },
+  {
+    "id": "14",
+    "problem": "Dandruff",
+    "remedy": "Fenugreek (Methi) Hair Mask",
+    "ingredients": ["Fenugreek seeds", "Water or Yogurt"],
+    "preparation": "Soak 2 tablespoons of fenugreek seeds overnight in water. Grind them into a fine paste the next morning. Mix with 2 tablespoons of yogurt. Apply to the scalp, leave for 30 mins, and wash off.",
+    "benefits": "Methi is rich in protein and nicotinic acid, treating dandruff, strengthening hair roots, and soothing scalp itchiness.",
+    "precautions": "Ensure you wash it out completely, as dried methi particles can be hard to remove from hair."
+  },
+  {
+    "id": "15",
+    "problem": "Insomnia (Sleeplessness)",
+    "remedy": "Nutmeg (Jaiphal) with Milk",
+    "ingredients": ["Nutmeg powder", "Warm milk"],
+    "preparation": "Add a tiny pinch (about 1/8th teaspoon) of freshly grated nutmeg powder into a cup of warm milk. Drink 30 minutes before bed.",
+    "benefits": "Nutmeg has natural sedative properties that help calm the mind and relax muscles, promoting deep sleep.",
+    "precautions": "Do not consume large amounts of nutmeg as it can be toxic and cause hallucinations or palpitations in high doses."
+  },
+  {
+    "id": "16",
+    "problem": "Joint Pain",
+    "remedy": "Warm Sesame Oil Massage",
+    "ingredients": ["Sesame oil"],
+    "preparation": "Slightly warm organic sesame oil. Gently massage the warm oil onto the aching joints for 10-15 minutes. Follow up with a warm water bath.",
+    "benefits": "Sesame oil penetrates deep into the tissues, providing warmth, lubricating joints, and reducing stiffness and inflammation.",
+    "precautions": "Do not massage vigorously over inflamed, swollen, red joints without expert advice."
+  },
+  {
+    "id": "17",
+    "problem": "Sunburn",
+    "remedy": "Aloe Vera Gel",
+    "ingredients": ["Fresh Aloe Vera leaf"],
+    "preparation": "Slice open a fresh aloe vera leaf and extract the clear gel. Apply a generous layer of this gel directly onto the sunburnt skin. Leave it on.",
+    "benefits": "Intensely cooling, hydrating, and anti-inflammatory, promoting rapid healing of burnt skin layers.",
+    "precautions": "Do not use the yellow sap found directly under the rind, as it can be irritating."
+  },
+  {
+    "id": "18",
+    "problem": "Cracked Heels",
+    "remedy": "Mustard Oil and Turmeric",
+    "ingredients": ["Mustard oil", "Turmeric powder", "Pumice stone"],
+    "preparation": "Soak feet in warm water for 10 mins and scrub lightly with a pumice stone. Dry feet. Mix 2 tsp mustard oil with 1/2 tsp turmeric. Apply generously, wear socks, and leave overnight.",
+    "benefits": "Mustard oil deeply moisturizes rough skin, while turmeric heals cracks and prevents fungal infections.",
+    "precautions": "Turmeric can stain sheets and socks, so always wear dark or old socks before sleeping."
+  },
+  {
+    "id": "19",
+    "problem": "Nausea",
+    "remedy": "Lemon and Mint Juice",
+    "ingredients": ["Fresh lemon or lime", "Fresh mint leaves", "Water"],
+    "preparation": "Crush 5-6 fresh mint leaves. Squeeze half a lemon into a small glass of water. Add the crushed mint and sip it slowly.",
+    "benefits": "The refreshing aroma of mint and the citric acid in lemon calm the stomach muscles and curb the feeling of nausea instantly.",
+    "precautions": "If nausea is severe, related to head trauma, or accompanied by chest pain, seek emergency care."
+  },
+  {
+    "id": "20",
+    "problem": "Bad Breath",
+    "remedy": "Cardamom (Elaichi) Chew",
+    "ingredients": ["Green Cardamom pods"],
+    "preparation": "Take a green cardamom pod and slowly chew its seeds after meals.",
+    "benefits": "Cardamom acts as a natural mouth freshener. Its antibacterial properties help kill bacteria causing bad breath and improve oral hygiene.",
+    "precautions": "Excessive chewing might cause mouth sores. Maintain regular dental hygiene alongside."
+  }
+]

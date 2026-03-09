@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AyurAI – Ancient Wisdom, Modern Access</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-mint: #f3fbf6;
+        --nav-deep: #0f5132;
+        --primary-emerald: #2ecc71;
+        --btn-hover: #27ae60;
+        --accent-gold: #f59e0b;
+        --secondary-coral: #ff7a59;
+        --cream-bg: #fffdf5;
+        --text-slate: #1f2933;
+        --white: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: var(--bg-mint);
+        color: var(--text-slate);
+        line-height: 1.6;
+      }
+
+      /* Navbar */
+      nav {
+        background-color: var(--nav-deep);
+        padding: 1.2rem 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        color: var(--white);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .logo {
+        font-weight: 700;
+        font-size: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      /* Hero Section */
+      .hero {
+        text-align: center;
+        padding: 4.5rem 1.5rem 2rem;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .hero p.tagline {
+        color: var(--secondary-coral);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+        color: var(--nav-deep);
+        font-weight: 400;
+        line-height: 1.2;
+      }
+
+      /* Main Container */
+      .app-container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 1.5rem 5rem;
+      }
+
+      /* Search Box */
+      .search-cream-box {
+        background-color: var(--cream-bg);
+        padding: 3rem 2.5rem;
+        border-radius: 24px;
+        box-shadow: 0 12px 30px rgba(15, 81, 50, 0.04);
+        margin-bottom: 3.5rem;
+        border: 1px solid rgba(46, 204, 113, 0.1);
+      }
+
+      .input-group {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 1.5rem;
+      }
+
+      input[type="text"] {
+        flex: 1;
+        padding: 1.2rem 1.5rem;
+        border: 2px solid #e2e8f0;
+        border-radius: 166px;
+        font-size: 1rem;
+        outline: none;
+        transition: 0.3s;
+        background-color: var(--white);
+      }
+
+      input[type="text"]:focus {
+        border-color: var(--primary-emerald);
+        box-shadow: 0 0 0 4px rgba(46, 204, 113, 0.1);
+      }
+
+      .btn-primary {
+        background-color: var(--primary-emerald);
+        color: white;
+        border: none;
+        padding: 0 2.5rem;
+        border-radius: 16px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 4px 10px rgba(46, 204, 113, 0.2);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--btn-hover);
+        transform: translateY(-2px);
+      }
+
+      .suggestions-text {
+        display: block;
+        text-align: center;
+        font-size: 0.85rem;
+        color: #64748b;
+        margin-bottom: 12px;
+        font-weight: 600;
+      }
+
+      .pills {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .pill {
+        background: var(--white);
+        color: var(--nav-deep);
+        padding: 7px 20px;
+        border-radius: 50px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid #e2e8f0;
+        transition: 0.2s;
+      }
+
+      .pill:hover {
+        background: var(--accent-gold);
+        color: white;
+        border-color: var(--accent-gold);
+      }
+
+      /* Remedy Cards */
+      .remedy-card {
+        background-color: var(--cream-bg);
+        border-radius: 20px;
+        padding: 2.5rem;
+        margin-bottom: 1.5rem;
+        border-left: 10px solid var(--accent-gold);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+        animation: fadeIn 0.5s ease-out;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(15px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .remedy-title {
+        color: var(--nav-deep);
+        font-size: 1.5rem;
+        margin-bottom: 1.2rem;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .section-label {
+        color: var(--secondary-coral);
+        font-weight: 700;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        margin-top: 1.2rem;
+        display: block;
+      }
+
+      .warning-strip {
+        background: rgba(245, 158, 11, 0.1);
+        color: #856404;
+        padding: 1.2rem;
+        border-radius: 12px;
+        margin-top: 2rem;
+        font-size: 0.85rem;
+        border: 1px solid var(--accent-gold);
+      }
+
+      /* Info Sections */
+      .info-section {
+        max-width: 1000px;
+        margin: 0 auto 5rem auto;
+        padding: 0 1.5rem;
+      }
+
+      .info-title {
+        text-align: center;
+        color: var(--nav-deep);
+        margin-bottom: 2.5rem;
+        font-size: 1.8rem;
+        position: relative;
+      }
+
+      .info-title::after {
+        content: "";
+        display: block;
+        width: 60px;
+        height: 4px;
+        background: var(--accent-gold);
+        margin: 10px auto;
+        border-radius: 2px;
+      }
+
+      .importance-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        margin-bottom: 5rem;
+      }
+
+      .info-card {
+        background-color: var(--cream-bg);
+        padding: 2rem;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 8px 20px rgba(15, 81, 50, 0.04);
+        transition: transform 0.3s ease;
+        border: 1px solid rgba(15, 81, 50, 0.05);
+      }
+
+      .info-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .info-card .icon-wrapper {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: var(--primary-emerald);
+      }
+
+      .info-card p {
+        font-size: 0.95rem;
+        color: var(--text-slate);
+        font-weight: 500;
+      }
+
+      /* Ingredients Grid */
+      .ingredients-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      .ingredient-card {
+        background-color: var(--white);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        transition: 0.3s ease;
+        border: 1px solid #edf2f7;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .ingredient-card:hover {
+        box-shadow: 0 15px 35px rgba(46, 204, 113, 0.1);
+      }
+
+      .ingredient-img-wrapper {
+        width: 100%;
+        height: 180px;
+        background-color: var(--white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        border-bottom: 1px solid #f1f5f9;
+      }
+
+      .ingredient-img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+      }
+
+      .ingredient-content {
+        padding: 1.5rem;
+        background-color: var(--cream-bg);
+        flex-grow: 1;
+      }
+
+      .ingredient-name {
+        color: var(--nav-deep);
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .ingredient-benefit {
+        font-size: 0.9rem;
+        color: var(--text-slate);
+        opacity: 0.9;
+      }
+
+      /* Sources Section Styles */
+      .sources-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+
+      .source-card {
+        background-color: var(--white);
+        padding: 2rem;
+        border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+        border: 1px solid rgba(15, 81, 50, 0.05);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: 0.3s;
+      }
+
+      .source-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+      }
+
+      .source-name {
+        color: var(--nav-deep);
+        font-weight: 700;
+        font-size: 1.1rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .source-desc {
+        font-size: 0.9rem;
+        color: var(--text-slate);
+        margin-bottom: 1.5rem;
+        flex-grow: 1;
+      }
+
+      .btn-source {
+        display: inline-block;
+        text-decoration: none;
+        background-color: var(--bg-mint);
+        color: var(--nav-deep);
+        padding: 0.8rem 1.5rem;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-align: center;
+        border: 1px solid var(--primary-emerald);
+        transition: 0.3s;
+      }
+
+      .btn-source:hover {
+        background-color: var(--primary-emerald);
+        color: var(--white);
+      }
+
+      footer {
+        text-align: center;
+        padding: 4rem;
+        color: #94a3b8;
+        font-size: 0.9rem;
+      }
+
+      #results-container {
+        display: none;
+      }
+
+      /* RAG Loading Animation */
+      .loading-container {
+        display: none;
+        text-align: center;
+        padding: 2rem;
+        background: var(--white);
+        border-radius: 16px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 2rem;
+        border: 1px solid var(--primary-emerald);
+      }
+
+      .spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid rgba(46, 204, 113, 0.2);
+        border-top: 4px solid var(--primary-emerald);
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 15px auto;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      .rag-status {
+        font-size: 1.1rem;
+        color: var(--nav-deep);
+        font-weight: 600;
+        margin-bottom: 5px;
+        transition: opacity 0.3s;
+      }
+
+      .rag-technical {
+        font-size: 0.85rem;
+        color: #64748b;
+        font-family: monospace;
+      }
+
+      @media (max-width: 600px) {
+        .hero h1 {
+          font-size: 1.5rem;
+        }
+        .hero p.tagline {
+          font-size: 1.1rem;
+        }
+        .input-group {
+          flex-direction: column;
+        }
+        .btn-primary {
+          padding: 1rem;
+        }
+      }
+
+      /* Render Markdown inside the dynamic box safely */
+      .markdown-container h3 {
+        color: var(--nav-deep);
+        margin-bottom: 0.5rem;
+        margin-top: 1rem;
+      }
+      .markdown-container p {
+        margin-bottom: 1rem;
+      }
+      .markdown-container ul {
+        margin-left: 1.5rem;
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">🌿 AyurAI</div>
+    </nav>
+
+    <header class="hero">
+      <p class="tagline">Ancient Wisdom, Modern Access</p>
+      <h1>Natural solutions for a healthy you</h1>
+    </header>
+
+    <main class="app-container">
+      <section class="search-cream-box">
+        <div class="input-group">
+          <input
+            type="text"
+            id="userInput"
+            placeholder="Describe your health issue (e.g., cough, acidity)..."
+          />
+          <button class="btn-primary" onclick="showRemedy()">Get Remedy</button>
+        </div>
+
+        <span class="suggestions-text">Example suggestions:</span>
+        <div class="pills">
+          <span class="pill" onclick="fillVal('Cough')">Cough</span>
+          <span class="pill" onclick="fillVal('Indigestion')">Indigestion</span>
+          <span class="pill" onclick="fillVal('Sore Throat')">Sore Throat</span>
+          <span class="pill" onclick="fillVal('Acidity')">Acidity</span>
+        </div>
+      </section>
+
+      <!-- Search Loading Indicator -->
+      <div id="loading-container" class="loading-container">
+        <div class="spinner"></div>
+        <div id="rag-status" class="rag-status">
+          Initializing RAG Pipeline...
+        </div>
+        <div id="rag-technical" class="rag-technical">
+          Connecting to backend server
+        </div>
+      </div>
+
+      <div id="results-container">
+        <h2 style="color: var(--nav-deep); margin-bottom: 2rem">
+          Recommended Ayurvedic Remedies
+        </h2>
+        <div id="remedy-list"></div>
+        <div class="warning-strip">
+          <strong>Disclaimer:</strong> This tool provides general Ayurvedic
+          guidance for minor health conditions and should not be considered a
+          medical diagnosis. Consult a professional for persistent symptoms.
+        </div>
+      </div>
+    </main>
+
+    <section class="info-section">
+      <h2 class="info-title">Importance of Ayurveda</h2>
+      <div class="importance-grid">
+        <div class="info-card">
+          <div class="icon-wrapper">🏺</div>
+          <p>Ayurveda is a 5000-year-old natural healing system from India.</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-wrapper">🧘</div>
+          <p>It focuses on balancing body, mind, and lifestyle.</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-wrapper">🍃</div>
+          <p>
+            Uses natural herbs, diet, and daily routines to maintain health.
+          </p>
+        </div>
+        <div class="info-card">
+          <div class="icon-wrapper">🛡️</div>
+          <p>Helps prevent diseases and supports holistic wellness.</p>
+        </div>
+      </div>
+
+      <h2 class="info-title">Common Ayurvedic Ingredients</h2>
+      <div class="ingredients-grid">
+        <!-- Turmeric -->
+        <div class="ingredient-card">
+          <div class="ingredient-img-wrapper">
+            <img
+              src="https://tse1.mm.bing.net/th/id/OIP.fNy4XeXx_M6iXeo2OQfeIgHaHa?pid=Api&P=0&h=180"
+              alt="Turmeric Root"
+              class="ingredient-img"
+            />
+          </div>
+          <div class="ingredient-content">
+            <h4 class="ingredient-name">Turmeric</h4>
+            <p class="ingredient-benefit">
+              Natural anti-inflammatory and immunity booster.
+            </p>
+          </div>
+        </div>
+        <!-- Ginger -->
+        <div class="ingredient-card">
+          <div class="ingredient-img-wrapper">
+            <img
+              src="https://tse2.mm.bing.net/th/id/OIP.aVK5ixp6tH0iEIvkAifIqAHaE8?pid=Api&P=0&h=180"
+              alt="Fresh Ginger Root"
+              class="ingredient-img"
+            />
+          </div>
+          <div class="ingredient-content">
+            <h4 class="ingredient-name">Ginger</h4>
+            <p class="ingredient-benefit">
+              Helps digestion and relieves nausea.
+            </p>
+          </div>
+        </div>
+        <!-- Tulsi -->
+        <div class="ingredient-card">
+          <div class="ingredient-img-wrapper">
+            <img
+              src="https://tse4.mm.bing.net/th/id/OIP.kdsGT6Ttw59OtQCL6bw3KgHaE8?pid=Api&P=0&h=180"
+              alt="Tulsi (Holy Basil) Leaves"
+              class="ingredient-img"
+            />
+          </div>
+          <div class="ingredient-content">
+            <h4 class="ingredient-name">Tulsi</h4>
+            <p class="ingredient-benefit">
+              Supports respiratory health and immunity.
+            </p>
+          </div>
+        </div>
+        <!-- Ashwagandha -->
+        <div class="ingredient-card">
+          <div class="ingredient-img-wrapper">
+            <img
+              src="https://tse2.mm.bing.net/th/id/OIP.S-IrdKcw575KmFzc3qto5QHaE8?pid=Api&P=0&h=180"
+              alt="Ashwagandha Root"
+              class="ingredient-img"
+            />
+          </div>
+          <div class="ingredient-content">
+            <h4 class="ingredient-name">Ashwagandha</h4>
+            <p class="ingredient-benefit">
+              Reduces stress and improves energy.
+            </p>
+          </div>
+        </div>
+        <!-- Amla -->
+        <div class="ingredient-card">
+          <div class="ingredient-img-wrapper">
+            <img
+              src="https://tse4.mm.bing.net/th/id/OIP.yqPqTvvn3BD_tTTC6oKbQQHaEM?pid=Api&P=0&h=180"
+              alt="Amla Fruit"
+              class="ingredient-img"
+            />
+          </div>
+          <div class="ingredient-content">
+            <h4 class="ingredient-name">Amla</h4>
+            <p class="ingredient-benefit">
+              Rich source of Vitamin C and supports immunity.
+            </p>
+          </div>
+        </div>
+        <!-- Neem -->
+        <div class="ingredient-card">
+          <div class="ingredient-img-wrapper">
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/002/840/065/large_2x/azadirachta-indica-a-branch-of-neem-tree-leaves-natural-medicine-photo.jpg"
+              alt="Neem Branch Leaves"
+              class="ingredient-img"
+            />
+          </div>
+          <div class="ingredient-content">
+            <h4 class="ingredient-name">Neem</h4>
+            <p class="ingredient-benefit">
+              Helps purify blood and supports skin health.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section">
+      <h2 class="info-title">Trusted Sources for Ayurvedic Remedies</h2>
+      <div class="sources-grid">
+        <!-- Ministry of AYUSH -->
+        <div class="source-card">
+          <div>
+            <h4 class="source-name">Ministry of AYUSH (India)</h4>
+            <p class="source-desc">
+              Official government body promoting Ayurveda, Yoga, Unani, Siddha,
+              and Homeopathy. Provides guidelines on herbal remedies and
+              treatments.
+            </p>
+          </div>
+          <a href="https://www.ayush.gov.in" target="_blank" class="btn-source"
+            >View Source</a
+          >
+        </div>
+        <!-- AYUSH Self-Care Guidelines -->
+        <div class="source-card">
+          <div>
+            <h4 class="source-name">AYUSH Self-Care Guidelines</h4>
+            <p class="source-desc">
+              Government-issued guidelines including home remedies like turmeric
+              milk and tulsi decoction for improving immunity.
+            </p>
+          </div>
+          <a
+            href="https://www.ayush.gov.in/docs/self-care-guidelines.pdf"
+            target="_blank"
+            class="btn-source"
+            >View Source</a
+          >
+        </div>
+        <!-- WHO -->
+        <div class="source-card">
+          <div>
+            <h4 class="source-name">World Health Organization</h4>
+            <p class="source-desc">
+              WHO reports and research supporting the global importance and
+              safety standards of traditional and herbal medicine.
+            </p>
+          </div>
+          <a
+            href="https://www.who.int/publications/i/item/9789241506096"
+            target="_blank"
+            class="btn-source"
+            >View Source</a
+          >
+        </div>
+        <!-- Indian Medicinal Plants Database -->
+        <div class="source-card">
+          <div>
+            <h4 class="source-name">Indian Medicinal Plants Database</h4>
+            <p class="source-desc">
+              A comprehensive database containing detailed botanical and
+              medicinal information about plants used in Ayurveda.
+            </p>
+          </div>
+          <a
+            href="http://www.medicinalplants.in"
+            target="_blank"
+            class="btn-source"
+            >View Source</a
+          >
+        </div>
+        <!-- Kaggle Dataset -->
+        <div class="source-card">
+          <div>
+            <h4 class="source-name">Indian Medicinal Plants Dataset</h4>
+            <p class="source-desc">
+              Open dataset on Kaggle containing structured information about
+              various medicinal plants used in traditional treatments.
+            </p>
+          </div>
+          <a
+            href="https://www.kaggle.com/datasets/aryashah2k/indian-medicinal-plants"
+            target="_blank"
+            class="btn-source"
+            >View Source</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 AyurAI Project | Ancient Wisdom Powered by AI</footer>
+
+    <!-- Include Marked.js to parse the Markdown coming from the backend -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+      function fillVal(v) {
+        document.getElementById("userInput").value = v;
+      }
+
+      async function showRemedy() {
+        const input = document.getElementById("userInput").value.trim();
+        if (!input) return;
+
+        const resultsContainer = document.getElementById("results-container");
+        const loadingContainer = document.getElementById("loading-container");
+        const statusEl = document.getElementById("rag-status");
+        const techEl = document.getElementById("rag-technical");
+        const list = document.getElementById("remedy-list");
+
+        // Hide results and show loading
+        resultsContainer.style.display = "none";
+        loadingContainer.style.display = "block";
+        list.innerHTML = "";
+
+        // RAG processing simulation steps for the UI (Runs while waiting for actual fetch)
+        const steps = [
+          {
+            text: "Tokenizing User Query...",
+            tech: "NLP processing of symptoms",
+          },
+          {
+            text: "Converting to Vector Embeddings...",
+            tech: "Calling gemini-embedding-001 model",
+          },
+          {
+            text: "Performing Cosine Similarity Search...",
+            tech: "Scanning in-memory JSON vector index",
+          },
+          {
+            text: "Retrieving Top Contexts...",
+            tech: "Fetching top 3 highest scoring documents",
+          },
+          {
+            text: "Synthesizing AI Response...",
+            tech: "Passing context to gemini-2.5-flash LLM",
+          },
+        ];
+
+        let stepIndex = 0;
+        statusEl.innerText = steps[0].text;
+        techEl.innerText = steps[0].tech;
+
+        // Cycle through the steps animation every 800ms to give a highly technical feel
+        const loadingInterval = setInterval(() => {
+          stepIndex++;
+          if (stepIndex < steps.length) {
+            statusEl.innerText = steps[stepIndex].text;
+            techEl.innerText = steps[stepIndex].tech;
+          } else {
+            statusEl.innerText = "Finalizing Output...";
+            techEl.innerText = "Parsing Markdown format";
+          }
+        }, 800);
+
+        try {
+          // Hit the actual backend API
+          const response = await fetch("http://localhost:3000/api/chat", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ query: input }),
+          });
+
+          const data = await response.json();
+
+          if (!response.ok || !data.success) {
+            throw new Error(data.error || "Failed to fetch remedy");
+          }
+
+          // Convert Markdown to HTML
+          const htmlContent = marked.parse(data.data);
+
+          list.innerHTML = `
+                <div class="remedy-card markdown-container">
+                    ${htmlContent}
+                </div>
+            `;
+        } catch (error) {
+          console.error("Error:", error);
+          list.innerHTML = `
+                <div class="remedy-card">
+                    <p style="color: red;">Failed to connect to the backend server. Make sure it is running on port 3000!</p>
+                </div>
+            `;
+        } finally {
+          // Stop the animation, hide loading, and show results
+          clearInterval(loadingInterval);
+          loadingContainer.style.display = "none";
+          resultsContainer.style.display = "block";
+
+          window.scrollTo({
+            top: document.getElementById("results-container").offsetTop - 100,
+            behavior: "smooth",
+          });
+        }
+      }
+    </script>
+  </body>
+</html>
